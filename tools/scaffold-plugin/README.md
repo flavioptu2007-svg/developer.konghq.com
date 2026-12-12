@@ -4,7 +4,7 @@ Automates the process of scaffolding a new plugin. It takes a plugin-name as an 
 
 ## How it works
 
-The script will copy the necessary templates from the `tools/scaffold-plugin/templates` directory into the `app/_plugins/plugin-name` directory.
+The script copies templates from `tools/scaffold-plugin/templates` into `app/_kong_plugins/plugin-name` and preserves existing files.
 
 ## How to run it
 

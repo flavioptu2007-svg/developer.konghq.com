@@ -1,9 +1,10 @@
 import minimist from "minimist";
 import { promises as fs, existsSync } from "fs";
 import path from "path";
+import { fileURLToPath } from "node:url";
 
 const argv = minimist(process.argv.slice(2));
-const __dirname = path.dirname(new URL(import.meta.url).pathname);
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 (async function () {
   const pluginName = argv._[0];
